@@ -17,6 +17,9 @@
 
 <h1 align="center">S23 Time Attend V1</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   MVP del sistema de checador de puntualidad con n8n, webhooks y ESP8266.
 </p>
